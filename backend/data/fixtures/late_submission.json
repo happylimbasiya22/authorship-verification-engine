@@ -1,0 +1,24 @@
+[
+  {
+    "id": "P201",
+    "source": "arXiv",
+    "timestamp": "2024-06-01T10:00:00Z",
+    "title": "Transformer Methods for Scientific Text",
+    "abstract": "We introduce transformer methods for scientific text understanding and evaluate them on academic datasets.",
+    "authors": [
+      "John Doe"
+    ],
+    "citation_count": 10
+  },
+  {
+    "id": "P202",
+    "source": "Conference",
+    "timestamp": "2024-06-05T10:00:00Z",
+    "title": "Transformer Methods for Scientific Text",
+    "abstract": "We introduce transformer methods for scientific text understanding and evaluate them on academic datasets.",
+    "authors": [
+      "Jane Smith"
+    ],
+    "citation_count": 30
+  }
+]

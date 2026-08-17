@@ -1,0 +1,3 @@
+id,source,timestamp,title,abstract,authors,citation_count
+C001,arXiv,2024-06-01T10:00:00Z,AI for Scholarly Search,We study neural methods for scholarly search and ranking.,John Doe,8
+C002,Conference,2024-06-01T10:20:00Z,AI for Scholarly Search,We study neural methods for scholarly search and ranking.,Jane Smith,12

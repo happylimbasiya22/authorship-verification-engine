@@ -1,0 +1,24 @@
+[
+  {
+    "id": "P001",
+    "source": "arXiv",
+    "timestamp": "2024-06-01T10:00:00Z",
+    "title": "Deep Learning for NLP",
+    "abstract": "We study deep learning methods for natural language processing.",
+    "authors": [
+      "John Doe"
+    ],
+    "citation_count": 12
+  },
+  {
+    "id": "P001",
+    "source": "Conference",
+    "timestamp": "2024-06-01T10:05:00Z",
+    "title": "Deep Learning for NLP",
+    "abstract": "We study deep learning methods for natural language processing.",
+    "authors": [
+      "John Doe"
+    ],
+    "citation_count": 12
+  }
+]

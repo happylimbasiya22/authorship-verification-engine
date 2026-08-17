@@ -1,0 +1,24 @@
+[
+  {
+    "id": "P101",
+    "source": "arXiv",
+    "timestamp": "2024-06-02T09:00:00Z",
+    "title": "Neural Models for Text Classification",
+    "abstract": "This paper presents neural models for text classification using contextual representations and supervised learning.",
+    "authors": [
+      "John Doe"
+    ],
+    "citation_count": 20
+  },
+  {
+    "id": "P102",
+    "source": "Blog",
+    "timestamp": "2024-06-02T12:00:00Z",
+    "title": "Neural Models for Text Classification",
+    "abstract": "This paper presents neural models for text classification using contextual representations and supervised learning.",
+    "authors": [
+      "Jane Smith"
+    ],
+    "citation_count": 5
+  }
+]

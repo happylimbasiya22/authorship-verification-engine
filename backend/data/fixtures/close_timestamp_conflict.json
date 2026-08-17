@@ -1,0 +1,24 @@
+[
+  {
+    "id": "P401",
+    "source": "arXiv",
+    "timestamp": "2024-06-06T10:00:00Z",
+    "title": "Graph Neural Networks for Research Mining",
+    "abstract": "We propose graph neural networks for research mining and evaluate graph representations on scholarly data.",
+    "authors": [
+      "John Doe"
+    ],
+    "citation_count": 15
+  },
+  {
+    "id": "P402",
+    "source": "Conference",
+    "timestamp": "2024-06-06T10:30:00Z",
+    "title": "Graph Neural Networks for Research Mining",
+    "abstract": "We propose graph neural networks for research mining and evaluate graph representations on scholarly data.",
+    "authors": [
+      "Jane Smith"
+    ],
+    "citation_count": 30
+  }
+]
